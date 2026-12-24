@@ -30,7 +30,7 @@ window.CONFIG = {
   //         Ex.: 55 (Brasil) + 31 (DDD) + 985657116 -> "5531985657116"
   // mensagem: texto que já vem pré-preenchido quando a pessoa abre o WhatsApp.
   whatsapp: {
-    numero: "",
+    numero: "5588994897535",
     mensagem: "Olá! Confirmo minha presença no aniversário da Manu."
   },
 
@@ -38,7 +38,7 @@ window.CONFIG = {
   // Link completo do Google Maps. Abra o local no Maps, clique em "Compartilar"
   // -> "Copiar link" e cole aqui (mantenha as aspas).
   confirmacaoUrl: "https://assessoriavip.com.br/rsvpUnico/4c1d2d80fac411f08516971e2bea08e6",
-  mapa: "https://maps.app.goo.gl/MAAMKHjMd63tVFFJ9",
+  mapa: "https://maps.app.goo.gl/kUAMioLLCSFJwqkv5",
 
   // ----- QUAIS TELAS APARECEM --------------------------------------------
   // video:     true  -> toca o vídeo (assets/video.mp4) depois da abertura.
